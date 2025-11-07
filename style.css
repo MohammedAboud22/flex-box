@@ -1,0 +1,76 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+header{
+    background-color: black;
+    padding: 12px 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+}
+header h1{
+    color: #fff;
+}
+header nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10PX;
+    margin: 10PX;
+}
+.container{
+    min-height: 100vh;
+    background-image: url(watches-bg\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.container h1{
+    color: #fff;
+    font-size: 3em;
+}
+.container p{
+    color: #fff;
+}
+.brodact{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+    gap: 30px;
+}
+.brodact .card{
+    width: 300px;
+    border-radius: 30px;
+    background-color: beige;
+    padding: 10px;
+
+}
+.brodact .card img{
+    width: 100%;
+}
+.brodact .card h1{
+    color: rgba(0, 0, 0, 0.203);
+    margin: 10px 0;
+}
+.brodact .card button{
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    background-color: #fff;
+    color: aqua;
+    padding: 10px;
+    user-select: none;
+}
